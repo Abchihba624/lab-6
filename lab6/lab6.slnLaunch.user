@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "lab6\\lab6.csproj",
+        "Action": "Start",
+        "DebugTarget": "lab6_Development"
+      }
+    ]
+  },
+  {
+    "Name": "Новый профиль (1)",
+    "Projects": [
+      {
+        "Path": "lab6\\lab6.csproj",
+        "Action": "Start",
+        "DebugTarget": "lab6_Staging"
+      }
+    ]
+  },
+  {
+    "Name": "Новый профиль (2)",
+    "Projects": [
+      {
+        "Path": "lab6\\lab6.csproj",
+        "Action": "Start",
+        "DebugTarget": "lab6_Production"
+      }
+    ]
+  }
+]

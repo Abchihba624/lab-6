@@ -1,0 +1,93 @@
+[
+  {
+    "ContainingType": "lab6.Controllers.ConfigurationController",
+    "Method": "GetAllConfiguration",
+    "RelativePath": "api/Configuration/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "lab6.Controllers.ConfigurationController",
+    "Method": "GetDirectConfiguration",
+    "RelativePath": "api/Configuration/direct",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "lab6.Controllers.ConfigurationController",
+    "Method": "GetEnvironmentInfo",
+    "RelativePath": "api/Configuration/environment",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "lab6.Controllers.ConfigurationController",
+    "Method": "GetEnvironmentVariables",
+    "RelativePath": "api/Configuration/environment-variables",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "lab6.Controllers.ConfigurationController",
+    "Method": "GetStronglyTypedConfiguration",
+    "RelativePath": "api/Configuration/strongly-typed",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "lab6.Controllers.EnvironmentController",
+    "Method": "GetEnvironmentSpecificSettings",
+    "RelativePath": "api/Environment/settings",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "lab6.Controllers.EnvironmentController",
+    "Method": "TestErrorHandling",
+    "RelativePath": "api/Environment/test-errors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "lab6.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[lab6.WeatherForecast, lab6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
